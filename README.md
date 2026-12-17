@@ -7,7 +7,7 @@ Deterministic hash code implementations for OpenFGA authorization model abstract
 [![NuGet](https://img.shields.io/nuget/v/Pure.Authorization.OpenFGA.Model.HashCodes)](https://www.nuget.org/packages/Pure.Authorization.OpenFGA.Model.HashCodes)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> **Status:** early development. The API below is implemented, but no package has been published yet.
+> **Status:** early development. The package is published on NuGet as a preview release.
 
 ## Overview
 
@@ -105,10 +105,10 @@ The canonical form is produced with `JsonDocument` and `Utf8JsonWriter` only, so
 
 ## Installation
 
-Not yet published. Once released:
+The package is published on [NuGet](https://www.nuget.org/packages/Pure.Authorization.OpenFGA.Model.HashCodes) as a preview release, so `--prerelease` is required:
 
 ```
-dotnet add package Pure.Authorization.OpenFGA.Model.HashCodes
+dotnet add package Pure.Authorization.OpenFGA.Model.HashCodes --prerelease
 ```
 
 ## Usage
