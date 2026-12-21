@@ -6,6 +6,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+- **Breaking:** updated `Pure.HashCodes` to `3.0.0`, which hashes strings as UTF-16
+  code units and adds a type prefix to aggregated hashes. Every hash value of this
+  package changes, so persisted hashes must be recomputed.
+
+---
+
 ## [0.1.0-preview.0.2.0] — 2026-11-11
 
 ### Added
